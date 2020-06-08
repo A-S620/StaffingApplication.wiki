@@ -1,0 +1,1 @@
+Labels: https://kivymd.readthedocs.io/en/latest/components/label/index.html
