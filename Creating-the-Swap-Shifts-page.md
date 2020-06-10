@@ -9,3 +9,5 @@ https://stackoverflow.com/questions/29332868/is-it-possible-to-read-from-more-th
 This is what it looks like so far:
 ![](https://github.com/AatikaSeedat/StaffingApplication/blob/Dev/Progress%20Pictures/Screenshot%202020-06-08%20at%2011.45.44.png)
 ![](https://github.com/AatikaSeedat/StaffingApplication/blob/Dev/Progress%20Pictures/Screenshot%202020-06-08%20at%2011.45.51.png)
+
+The code for getting the selected date from the date picker: https://stackoverflow.com/questions/59724097/kivymd-datepicker-not-resizing-with-screen-size
