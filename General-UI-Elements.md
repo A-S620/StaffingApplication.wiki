@@ -5,3 +5,5 @@ TextField: https://stackoverflow.com/questions/48515214/python-how-add-a-datepic
 BoxLayout: https://kivy.org/doc/stable/api-kivy.uix.boxlayout.html#
 
 Centring Elements: https://stackoverflow.com/questions/35572211/how-to-center-buttons-in-kivy
+
+Getting inputs from text fields: https://stackoverflow.com/questions/51177894/python-kivymd-get-data-from-textfields
