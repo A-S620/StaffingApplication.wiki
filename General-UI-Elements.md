@@ -14,6 +14,10 @@ Get screen dimensions: https://www.sololearn.com/Discuss/1490781/python-kivy-get
 
 Anchor Layout: https://kivy.org/doc/stable/api-kivy.uix.anchorlayout.html
 
+Dropdown items: https://github.com/HeaTTheatR/KivyMD/wiki/Components-DropDownItem
+
+Dropdown List: https://kivy.org/doc/stable/api-kivy.uix.dropdown.html
+
 When creating the layout for a screen, add colour to layout elements to see what it will look like once components are added in:
 ![](https://github.com/AatikaSeedat/StaffingApplication/blob/Dev/Progress%20Pictures/Screenshot%202020-06-12%20at%2013.57.25.png)
 To add colour
