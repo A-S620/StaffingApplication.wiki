@@ -1,0 +1,1 @@
+This page outlines the key data structures in Staffly.
