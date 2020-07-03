@@ -14,3 +14,11 @@ I decided to use Material UI to create the front end of my application. For the 
 
 ## Improvements
 I need to outline the goals of the project so that I can direct my efforts in a clear direction.
+
+# Sprint 1
+In this Sprint, I worked on:
+1. Create UI base
+2. Research and Design database structure.
+3. Create Homepage.
+3. Create Days Off-Page.
+4. Create a database structure. 
