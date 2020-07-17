@@ -5,3 +5,5 @@ Navigating Pages -https://stackoverflow.com/questions/37295377/how-to-navigate-f
 Navigation Bar on every page- https://stackoverflow.com/questions/45781056/react-router-dom-how-to-include-a-navigation-bar-on-every-page
 
 Calendar: https://kiarash-z.github.io/react-modern-calendar-datepicker/
+
+Scheduler: https://devexpress.github.io/devextreme-reactive/react/scheduler/docs/guides/views/
