@@ -22,3 +22,41 @@ In this Sprint, I worked on:
 3. Create Homepage.
 3. Create Days Off-Page.
 4. Create a database structure. 
+
+## What Went Well
+I managed to create the UI base and a few of the key pages. I also created a rough draft diagram of the database structure.
+
+## Improvements
+I still need to research database implementation. I think I will leave this ticket for the next sprint. Because of this, I wasn't able to create the database structure.
+
+# Sprint 2
+In this Sprint I worked on the following tickets:
+1. Research and Design Database Structure.
+2. Create a database structure.
+3. Build API.
+4. Create amend data page.
+5. Create swap shifts page.
+
+## What Went Well
+I continued working on the UI and managed to make the pages. I had a look at the database implementation, I found that you can use MySQL, MariaDB or MongoDB. However, all of these implementations are costly. Especially since I would have to store the database in AWS RDS (Relational Database Service).
+
+## Improvements
+I managed to complete all my UI tickets and the Research and Design Database Structure ticket. I built an API using ExpressJS, which includes a Server. The server has middleware, which mocks responses from the backend. I did this in the meantime so that I can continue developing my application whilst I research implementation for a database.
+
+# Sprint 
+In this Sprint I worked on the following tickets:
+
+
+## What Went Well
+
+
+## Improvements
+
+# Sprint 
+In this Sprint I worked on the following tickets:
+
+
+## What Went Well
+
+
+## Improvements
