@@ -11,3 +11,9 @@ Scheduler: https://devexpress.github.io/devextreme-reactive/react/scheduler/docs
 ExpressJS API: https://expressjs.com/
 
 Material UI: https://material-ui.com/
+
+Enzyme UI testing: https://enzymejs.github.io/enzyme/
+
+Jest React testing: https://jestjs.io/
+
+ReduxJS: https://redux.js.org/
