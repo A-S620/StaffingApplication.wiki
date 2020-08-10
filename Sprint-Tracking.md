@@ -65,6 +65,7 @@ In this Sprint I worked on the following tickets:
 3. Staffly logo.
 4. Create settings page.
 5. Create a help centre page.
+6. Days Off Unit testing 
 
 ## What Went Well
 
