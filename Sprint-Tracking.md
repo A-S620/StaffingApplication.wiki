@@ -58,9 +58,13 @@ I completed all my tickets for this sprint.
 ## Improvements
 Even though I have temporarily created a store for my database, I still need to modify the application so that it allows integration with a database.
 
-# Sprint 
+# Sprint 4
 In this Sprint I worked on the following tickets:
-
+1. Navigation Unit testing.
+2. Home unit testing.
+3. Staffly logo.
+4. Create settings page.
+5. Create a help centre page.
 
 ## What Went Well
 
