@@ -7,3 +7,7 @@ Navigation Bar on every page- https://stackoverflow.com/questions/45781056/react
 Calendar: https://kiarash-z.github.io/react-modern-calendar-datepicker/
 
 Scheduler: https://devexpress.github.io/devextreme-reactive/react/scheduler/docs/guides/views/
+
+ExpressJS API: https://expressjs.com/
+
+Material UI: https://material-ui.com/
