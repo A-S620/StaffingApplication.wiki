@@ -17,3 +17,5 @@ Enzyme UI testing: https://enzymejs.github.io/enzyme/
 Jest React testing: https://jestjs.io/
 
 ReduxJS: https://redux.js.org/
+
+Jest and Enzyme issues: https://medium.com/@shubhgupta147/how-i-solved-issues-while-setting-up-jest-and-enzyme-in-a-react-app-created-using-webpack-7e321647f080
