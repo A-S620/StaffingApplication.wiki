@@ -68,6 +68,16 @@ In this Sprint I worked on the following tickets:
 6. Days Off Unit testing 
 
 ## What Went Well
+I have created the UI pages and carried out unit testing for some of the modules.
+
+## Improvements
+I need to figure out how to unit test the date selector with Enzyme and Jest. The date selector uses a CSS file, which cannot be recognised by Enzyme. If I cannot unit test this, I have to rely on the fact that it's a public library and has already been unit tested.
+
+# Sprint 
+In this Sprint I worked on the following tickets:
+
+
+## What Went Well
 
 
 ## Improvements
