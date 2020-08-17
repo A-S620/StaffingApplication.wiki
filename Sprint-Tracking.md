@@ -24,10 +24,10 @@ In this Sprint, I worked on:
 4. Create a database structure. 
 
 ## What Went Well
-I managed to create the UI base and a few of the key pages. I also created a rough draft diagram of the database structure.
+I managed to create the UI base and a few of the critical pages. I also created a rough draft diagram of the database structure.
 
 ## Improvements
-I still need to research database implementation. I think I will leave this ticket for the next sprint. Because of this, I wasn't able to create the database structure.
+I still need to research database implementation. I think I will leave this ticket for the next Sprint. Because of this, I wasn't able to create the database structure.
 
 # Sprint 2
 In this Sprint I worked on the following tickets:
@@ -38,7 +38,7 @@ In this Sprint I worked on the following tickets:
 5. Create swap shifts page.
 
 ## What Went Well
-I continued working on the UI and managed to make the pages. I had a look at the database implementation, I found that you can use MySQL, MariaDB or MongoDB. However, all of these implementations are costly. Especially since I would have to store the database in AWS RDS (Relational Database Service).
+I continued working on the UI and managed to make the pages. I had a look at the database implementation. I found that you can use MySQL, MariaDB or MongoDB. However, all of these implementations are costly especially since I would have to store the database in AWS RDS (Relational Database Service).
 
 ## Improvements
 I managed to complete all my UI tickets and the Research and Design Database Structure ticket. I built an API using ExpressJS, which includes a Server. The server has middleware, which mocks responses from the backend. I did this in the meantime so that I can continue developing my application whilst I research implementation for a database.
@@ -53,7 +53,7 @@ In this Sprint I worked on the following tickets:
 I found a library which has a built-in scheduler that I used for my calendar page.
 I researched testing and found and setup Enzyme and Jest, which are both libraries that I can use to test React. I created the structure and implemented the testing framework so that I can begin unit testing.
 I also decided to implement my database as a State container using Redux, as a short term workaround the costs of hosting on AWS. 
-I completed all my tickets for this sprint.
+I completed all my tickets for this Sprint.
 
 ## Improvements
 Even though I have temporarily created a store for my database, I still need to modify the application so that it allows integration with a database.
@@ -73,9 +73,14 @@ I have created the UI pages and carried out unit testing for some of the modules
 ## Improvements
 I need to figure out how to unit test the date selector with Enzyme and Jest. The date selector uses a CSS file, which cannot be recognised by Enzyme. If I cannot unit test this, I have to rely on the fact that it's a public library and has already been unit tested.
 
-# Sprint 
+# Sprint 4
 In this Sprint I worked on the following tickets:
-
+1. Home unit testing.
+2. Amend data unit testing.
+3. Connect settings to Redux.
+4. Connect days off to Redux.
+5. Connect Amend data to Redux.
+6. Connect notifications to Redux.
 
 ## What Went Well
 
